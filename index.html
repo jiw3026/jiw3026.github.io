@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roseanne Jiwon Park — Applied AI Researcher</title>
+<meta name="description" content="Roseanne Jiwon Park (박지원) — M.S. researcher in Applied AI at Sungkyunkwan University. Medical and multimodal AI, industrial anomaly detection, reliable deployment.">
+<meta property="og:title" content="Roseanne Jiwon Park — Applied AI Researcher">
+<meta property="og:description" content="Medical and multimodal AI · Industrial anomaly detection · Reliable deployment">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B2545; --blue:#1F5F8B; --sky:#E8F0F7; --ink:#1B1F24; --muted:#5B6470;
+  --line:#E3E7EC; --bg:#FFFFFF; --soft:#F7F9FB; --accent:#C8553D;
+  --serif:'Source Serif 4',Georgia,'Times New Roman',serif;
+  --sans:'Inter',-apple-system,'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-family:var(--serif);font-weight:700;font-size:19px;color:var(--navy)}
+.brand:hover{text-decoration:none}
+.links{display:flex;gap:22px;font-size:14px}
+.links a{color:var(--muted)}
+.links a:hover,.links a.on{color:var(--navy);text-decoration:none}
+.menu{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:14px;color:var(--navy)}
+
+/* hero */
+header.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--blue) 100%);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:150px 1fr;gap:36px;align-items:center;padding-top:64px;padding-bottom:64px}
+.mono{width:150px;height:150px;border-radius:50%;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.35);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:54px;font-weight:600;letter-spacing:1px}
+.hero h1{font-family:var(--serif);font-size:44px;line-height:1.15;margin:0 0 6px;font-weight:700}
+.hero .ko{white-space:nowrap;display:inline-block;font-size:18px;opacity:.8;margin-left:6px;font-weight:400}
+.hero .role{font-size:17px;opacity:.92;margin:0 0 14px}
+.hero .tag{font-family:var(--serif);font-size:21px;font-style:italic;opacity:.95;margin:0 0 22px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;font-size:14px;font-weight:500;border:1px solid rgba(255,255,255,.45);color:#fff}
+.btn:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.btn svg{width:16px;height:16px;fill:currentColor}
+
+/* sections */
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+section.alt{background:var(--soft)}
+h2{font-family:var(--serif);font-size:30px;color:var(--navy);margin:0 0 8px;font-weight:700}
+.lead{color:var(--muted);margin:0 0 32px;max-width:720px}
+h3{font-family:var(--serif);font-size:20px;color:var(--navy);margin:32px 0 14px}
+
+/* about */
+.about{display:grid;grid-template-columns:1.5fr 1fr;gap:40px}
+.about p{margin:0 0 14px}
+.focus{display:grid;gap:12px}
+.focus div{background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:10px;padding:12px 16px}
+.focus b{display:block;color:var(--navy);font-size:15px}
+.focus span{color:var(--muted);font-size:14px}
+.edu{margin-top:18px;font-size:14.5px}
+.edu div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px dashed var(--line)}
+.edu small{color:var(--muted);white-space:nowrap}
+
+/* news */
+.news{list-style:none;margin:0;padding:0}
+.news li{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.news li:last-child{border-bottom:0}
+.news time{font-weight:600;color:var(--blue);font-size:14px}
+
+/* pubs */
+.pub{display:grid;grid-template-columns:170px 1fr;gap:22px;padding:22px 0;border-bottom:1px solid var(--line)}
+.pub:last-child{border-bottom:0}
+.venue{font-weight:600;color:var(--navy);font-size:14px}
+.venue .pill{display:inline-block;margin-top:6px}
+.pub .t{font-family:var(--serif);font-size:18.5px;font-weight:600;color:var(--ink);line-height:1.35}
+.pub .a{color:var(--muted);font-size:14.5px;margin:4px 0}
+.pub .a b{color:var(--ink)}
+.pub .d{font-size:14.5px;margin:6px 0 8px}
+.pill{font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--sky);color:var(--blue);margin-right:6px}
+.pill.oral{background:#FCE9E4;color:var(--accent)}
+.pill.award{background:#FFF4D6;color:#8A6100}
+.lk{display:flex;flex-wrap:wrap;gap:8px}
+.lk a{font-size:13px;font-weight:500;padding:3px 11px;border:1px solid var(--line);border-radius:6px;color:var(--navy);background:#fff}
+.lk a:hover{border-color:var(--blue);text-decoration:none}
+.compact{list-style:none;padding:0;margin:0;font-size:14.5px}
+.compact li{padding:8px 0;border-bottom:1px dashed var(--line)}
+.compact li:last-child{border-bottom:0}
+.compact .v{color:var(--muted)}
+
+/* projects */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+.filters button{font-family:var(--sans);font-size:13.5px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer}
+.filters button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;transition:box-shadow .15s,transform .15s}
+.card:hover{box-shadow:0 8px 24px rgba(11,37,69,.08);transform:translateY(-2px)}
+.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:6px}
+.card .yr{font-size:12.5px;color:var(--muted);white-space:nowrap}
+.card h4{font-family:var(--serif);font-size:18px;margin:0;color:var(--navy);line-height:1.3}
+.card .role{font-size:13px;color:var(--blue);font-weight:600;margin:4px 0 8px}
+.card p{font-size:14.5px;margin:0 0 12px;flex:1}
+.card .stack{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.card .stack span{font-size:12px;background:var(--soft);border:1px solid var(--line);border-radius:5px;padding:1px 7px;color:var(--muted)}
+.card .res{font-size:13px;color:#8A6100;background:#FFF8E6;border-radius:6px;padding:5px 9px;margin-bottom:12px}
+.card.hide{display:none}
+
+/* timeline */
+.tl{position:relative;margin:0;padding:0 0 0 22px;list-style:none}
+.tl:before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl li{position:relative;padding:0 0 22px}
+.tl li:before{content:"";position:absolute;left:-22px;top:7px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--blue)}
+.tl .when{font-size:13px;color:var(--muted)}
+.tl .what{font-weight:600;color:var(--navy)}
+.tl .where{font-size:14.5px}
+.tl .note{font-size:14px;color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+
+/* honors */
+.hon{list-style:none;padding:0;margin:0}
+.hon li{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.hon li:last-child{border-bottom:0}
+.hon .y{font-weight:600;color:var(--blue)}
+.hon .o{color:var(--muted);font-size:13.5px}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.skills div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
+.skills b{display:block;color:var(--navy);margin-bottom:6px;font-size:14px}
+.skills span{font-size:14px;color:var(--muted)}
+
+/* contact */
+.contact{text-align:center}
+.contact .btns{justify-content:center;margin-top:18px}
+.contact .btn{color:var(--navy);border-color:var(--line);background:#fff}
+.contact .btn:hover{border-color:var(--blue);background:#fff}
+footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
+
+@media (max-width:820px){
+  .links{display:none;position:absolute;top:60px;left:0;right:0;background:#fff;flex-direction:column;gap:0;border-bottom:1px solid var(--line)}
+  .links.open{display:flex}
+  .links a{padding:12px 24px;border-top:1px solid var(--line)}
+  .menu{display:block}
+  .hero .wrap{grid-template-columns:1fr;text-align:left;gap:20px;padding-top:44px;padding-bottom:44px}
+  .mono{width:96px;height:96px;font-size:34px}
+  .hero h1{font-size:34px}
+  .about,.two{grid-template-columns:1fr}
+  .pub{grid-template-columns:1fr;gap:6px}
+  .news li{grid-template-columns:80px 1fr}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Roseanne Jiwon Park</a>
+    <button class="menu" aria-label="Open menu" onclick="document.querySelector('.links').classList.toggle('open')">Menu</button>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#publications">Publications</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#honors">Honors</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="mono" aria-hidden="true">RP</div>
+    <div>
+      <h1>Roseanne Jiwon Park<span class="ko">박지원</span></h1>
+      <p class="role">M.S. researcher, Applied Artificial Intelligence · Sungkyunkwan University (LAMDA Lab)</p>
+      <p class="tag">Building AI for places where mistakes are expensive — hospitals, clinics, and factory floors.</p>
+      <div class="btns">
+        <a class="btn" href="mailto:energ.onee@gmail.com"><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg>Email</a>
+        <a class="btn" href="https://scholar.google.com/citations?user=JDl1kOsAAAAJ"><svg viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zm-6 10.2V17l6 3.3 6-3.3v-3.8l-6 3.3-6-3.3z"/></svg>Google Scholar</a>
+        <a class="btn" href="https://github.com/jiw3026"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7 3.6 3.6 0 0 1 .1-2.7s.8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>GitHub</a>
+        <a class="btn" href="https://linktr.ee/jiw3026"><svg viewBox="0 0 24 24"><path d="M10.6 14.5h2.8V22h-2.8zM3.6 8.6h5.6L5.3 4.9l2-2 3.4 3.5V1.5h2.8v4.9L16.9 3l2 2-3.9 3.7h5.6v2.8h-5.6l4 3.9-2 2-5-5-5 5-2-2 4-3.9H3.6z"/></svg>Linktree</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <div class="about">
+      <div>
+        <p>I am an M.S. researcher in the Department of Applied Artificial Intelligence at <b>Sungkyunkwan University</b>, advised by <b>Prof. Hayoung Oh</b> in the LAMDA Lab (Learning and Mining from Multimodal DAtaset).</p>
+        <p>I came to AI from <b>statistics</b>. During my B.S. at Sookmyung Women's University I took on applied projects in finance, public data and NLP, then worked on recipe generation and diet recommendation in the AI team at <b>Daewoong Pharmaceutical</b>. I am now also a researcher at <b>CiKLux</b>, a healthcare and clinical company.</p>
+        <p>My work is application-driven. If the data is medical or multimodal (chest X-rays, clinical records, sensor streams, images with text), I want to work with it. I also build datasets and models for industrial inspection, and I care about whether a model should answer at all: selective prediction, calibration and evidence checking.</p>
+        <div class="edu">
+          <div><span><b>M.S., Applied Artificial Intelligence</b> — Sungkyunkwan University</span><small>2025 – present</small></div>
+          <div><span><b>B.S., Statistics · IT Engineering</b> (double major), Big Data Analytics (interdisciplinary) — Sookmyung Women's University</span><small>2020 – 2025</small></div>
+        </div>
+      </div>
+      <div class="focus">
+        <div><b>Medical &amp; clinical AI</b><span>Chest X-ray, OCT, ICU time series, clinical knowledge claims</span></div>
+        <div><b>Industrial anomaly detection</b><span>Inspection datasets and time-series / surface defect models</span></div>
+        <div><b>Multimodal reasoning</b><span>Vision-language models, emotion reasoning, multi-agent diagnosis</span></div>
+        <div><b>Reliable deployment</b><span>Selective prediction, abstention, calibration, evidence auditing</span></div>
+      </div>
+    </div>
+
+    <h3>News</h3>
+    <ul class="news">
+      <li><time>Dec 2026</time><span><b>TAESAN</b> will be presented at <b>ACCV 2026</b> in Osaka.</span></li>
+      <li><time>Nov 2026</time><span>Received the <b>Minister of Oceans and Fisheries Award</b> at the 2026 Ocean Science AI × Big Data Competition, and presented the ocean-observation AI poster at the Korean Society of Oceanography.</span></li>
+      <li><time>Oct 2026</time><span>Co-authored <b>SPHERE</b> presented at <b>IEEE ISMAR 2026</b>.</span></li>
+      <li><time>Aug 2026</time><span>Poster on MLLM-generated clinical knowledge claims at <b>KDD 2026</b>.</span></li>
+      <li><time>Jun 2026</time><span><b>BatterySurAD</b> presented as an <b>oral</b> at <b>PAKDD 2026</b>.</span></li>
+      <li><time>Nov 2025</time><span><b>MAMBA-PAD</b> poster at the <b>ICDM 2025</b> OWAD workshop — <a href="https://youtu.be/CD0IHh44LxQ">watch the talk</a>.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="publications" class="alt">
+  <div class="wrap">
+    <h2>Publications</h2>
+    <p class="lead">International conferences and workshops. <b>Bold</b> marks me.</p>
+
+    <div class="pub">
+      <div class="venue">ACCV 2026<br><span class="pill">Conference</span></div>
+      <div>
+        <div class="t">Confidence Is Not Evidence: TAESAN for Evidence-Aware Selective Prediction in Chest X-Rays</div>
+        <div class="a"><b>Jiwon Park</b>, Hayoung Oh</div>
+        <div class="d">A chest X-ray classifier should abstain when its confidence is not backed by image evidence. TAESAN ties the abstention decision to evidence grounding, not to the softmax score alone.</div>
+        <div class="lk"><a href="https://github.com/jiw3026/TAESAN-Confidence-is-NOT-Evidence-Evidence-Aware-Selective-Prediction-in-Chest-X-Rays">Code</a></div>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="venue">PAKDD 2026<br><span class="pill oral">Oral</span></div>
+      <div>
+        <div class="t">BatterySurAD: A Dataset for Anomaly Detection on Pouch-Type Reflective Battery Surfaces with Spatial Zone Annotations</div>
+        <div class="a"><b>Jiwon Park</b>, Dohwan Kim, Bongseok Choi, Giljun Lee, Hayoung Oh</div>
+        <div class="d">An industrial inspection dataset of reflective pouch-cell surfaces with dual-view images, four defect types and 15-zone spatial annotations.</div>
+        <div class="lk"><a href="https://github.com/jiw3026/BatterySurAD">Code &amp; data</a></div>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="venue">KDD 2026<br><span class="pill">Poster</span></div>
+      <div>
+        <div class="t">More Modality, Less Reliability? A Negative Result on MLLM-Generated Clinical Knowledge Claims</div>
+        <div class="a"><b>Jiwon Park</b>, Hayoung Oh</div>
+        <div class="d">Adding modalities to a multimodal LLM does not make its clinical knowledge claims more reliable — a negative result.</div>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="venue">ICDM 2025 · OWAD Workshop<br><span class="pill">Poster</span></div>
+      <div>
+        <div class="t">MAMBA-PAD: Selective State Space Anomaly Detection with Channel-wise Gating and Stabilized Dual-Objective Training</div>
+        <div class="a"><b>Jiwon Park</b>, Hayoung Oh</div>
+        <div class="d">Time-series anomaly detection with a Mamba backbone, channel-wise gating and a stabilized dual-objective loss.</div>
+        <div class="lk"><a href="https://github.com/jiw3026/MAMBA_Paper_code">Code</a><a href="https://youtu.be/CD0IHh44LxQ">Video</a></div>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="venue">WWW 2026<br><span class="pill oral">Oral</span></div>
+      <div>
+        <div class="t">AIMER: Affective Intention-guided Multimodal Emotion Reasoner for Visual Emotion Analysis in Social Media</div>
+        <div class="a">Yubeen Lee, Shinyu Park, <b>Jiwon Park</b>, Eunil Park</div>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="venue">IEEE ISMAR 2026<br><span class="pill">Conference</span></div>
+      <div>
+        <div class="t">SPHERE: Adaptive VR Indoor Scene Generation via LLM-Enhanced Spatial Preference Learning and Human-in-the-Loop RL</div>
+        <div class="a">Hyeonmin Lee, Zheng Wei, Kyungmin Kwon, Jumin Seo, <b>Jiwon Park</b>, Hayoung Oh</div>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="venue">KSO 2026<br><span class="pill">Poster</span><br><span class="pill award">Minister's Award</span></div>
+      <div>
+        <div class="t">AI-based Quality Control, Reconstruction and Forecasting for More Reliable Ocean Observation Data</div>
+        <div class="a"><b>Jiwon Park</b> · Korean Society of Oceanography Fall Meeting, Ulsan</div>
+        <div class="d">Structure-aware models for flagging bad sensor readings, reconstructing vertical profiles and short-term forecasting.</div>
+        <div class="lk"><a href="https://github.com/jiw3026/structure-aware-ocean-observation-ai">Code</a></div>
+      </div>
+    </div>
+
+    <h3>Journal &amp; domestic conferences (Korea)</h3>
+    <ul class="compact">
+      <li>Hyeonmin Lee, <b>Jiwon Park</b>, Hayoung Oh. DynaMix-T: 텍스트 표현 학습 성능 향상을 위한 동적 보간 기법의 제안. <span class="v">Journal of the Korea Institute of Information and Communication Engineering (JKIICE)</span></li>
+      <li><b>박지원</b>, 김승주, 김지현, 신현정. 실시간 데이터의 패턴 처리 기법. <span class="v">Korean Society for Internet Information (KSII), 2024</span></li>
+      <li>김지현, 김승주, <b>박지원</b>, 신현정. 에너지 관리 시스템 데이터 기반 화재 위험 감지 알고리즘 비교 분석. <span class="v">Korean Institute of Information Scientists and Engineers (KIISE), 2024</span></li>
+      <li>김승주, 김지현, <b>박지원</b>, 신현정. 화재 위험 관리: 서버 사이드 애플리케이션의 CI/CD. <span class="v">KSII, 2024</span></li>
+      <li>김태경, 박은주, <b>박지원</b>, 한아림. NLP 알고리즘을 활용한 A.I 보이스피싱 탐지 솔루션. <span class="v">ACK (Korea Information Processing Society), 2023</span></li>
+    </ul>
+
+    <h3>Thesis &amp; software</h3>
+    <ul class="compact">
+      <li><b>M.S. thesis</b> — When Medical Vision-Language Models Should Not Debate: Selective Negative-Evidence Attrition and Competence-Aware Aggregation in CXR Finding Assessment. <span class="v">Sungkyunkwan University, 2026</span></li>
+      <li><b>Registered software</b> — TAESAN (C-2026-049289) · TrajGate, a selective-abstention toolkit for clinical sequential recommendation (C-2026-049290). <span class="v">Korea Copyright Commission</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="lead">Applied and team projects outside of papers — hackathons, industry collaborations and things I built to learn. Smaller experiments live in <a href="https://github.com/jiw3026/explorations">explorations</a>.</p>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="on" data-f="all">All</button>
+      <button data-f="med">Medical &amp; health</button>
+      <button data-f="nlp">NLP &amp; LLM</button>
+      <button data-f="ts">Time series &amp; anomaly</button>
+      <button data-f="ds">Data science</button>
+      <button data-f="app">Apps &amp; systems</button>
+    </div>
+    <div class="grid">
+
+      <article class="card" data-c="nlp app">
+        <div class="top"><h4>AI voice-phishing detection</h4><span class="yr">2023</span></div>
+        <div class="role">Team lead · language-model training</div>
+        <p>Call audio goes through speech-to-text into fine-tuned Korean language models, and the result is shown as a real-time alert on a web page and a Raspberry Pi LED.</p>
+        <div class="res">Encouragement Award, Korea IT Women Enterprise Association · ACK 2023 paper</div>
+        <div class="stack"><span>KoBigBird</span><span>DeBERTa</span><span>AWS Transcribe</span><span>Flask</span><span>Raspberry Pi</span></div>
+        <div class="lk"><a href="https://github.com/Voice-Phishing-Prevention-Project">GitHub org</a></div>
+      </article>
+
+      <article class="card" data-c="med nlp app">
+        <div class="top"><h4>Recipe generation &amp; diet recommendation</h4><span class="yr">2023 – 24</span></div>
+        <div class="role">Daewoong Pharmaceutical AI Scholarship · data &amp; UI</div>
+        <p>A recipe search and generation assistant for an in-house diet service: a recipe corpus of about 210K items, LLM-based recipe transformation, and dish-image generation. I built the external recipe data and the Streamlit screens.</p>
+        <div class="stack"><span>Elasticsearch</span><span>GPT-3.5</span><span>Stable Diffusion</span><span>Streamlit</span><span>AWS EC2</span></div>
+        <div class="lk"><a href="https://github.com/jiw3026/image_wellda">Image-generation code</a></div>
+      </article>
+
+      <article class="card" data-c="med app">
+        <div class="top"><h4>AEYE — OCT eye-disease diagnosis web</h4><span class="yr">2024</span></div>
+        <div class="role">Hanium program team project</div>
+        <p>A web service for clinicians that classifies eye diseases from OCT images, deployed on AWS.</p>
+        <div class="stack"><span>Django</span><span>Next.js</span><span>MySQL</span><span>Nginx</span><span>AWS EC2</span></div>
+        <div class="lk"><a href="https://github.com/2024-Hanium-A-EYE">GitHub org</a></div>
+      </article>
+
+      <article class="card" data-c="med app">
+        <div class="top"><h4>Mindrium platform</h4><span class="yr">Lab project</span></div>
+        <div class="role">National research project · platform development</div>
+        <p>Platform work for a mental-health self-care service built in my lab's national research project. Using MongoDB for medical-domain data led to my talk at the first MongoDB Korea Meetup.</p>
+        <div class="stack"><span>MongoDB</span></div>
+      </article>
+
+      <article class="card" data-c="ts app">
+        <div class="top"><h4>Real-time power-pattern modeling for fire risk</h4><span class="yr">2024</span></div>
+        <div class="role">WISET team · first-author paper on my part</div>
+        <p>Streaming appliance-power data for fire-risk monitoring. I implemented and compared a Cached Transformer and Emformer for real-time pattern processing, and presented the team's results.</p>
+        <div class="stack"><span>PyTorch</span><span>Emformer</span><span>Cached Transformer</span></div>
+        <div class="lk"><a href="https://github.com/Wiset-MJJ">GitHub org</a></div>
+      </article>
+
+      <article class="card" data-c="ds">
+        <div class="top"><h4>Green-consumption scoring from card data</h4><span class="yr">2022</span></div>
+        <div class="role">Team 신빅해 · Shinhan Big Data Hackathon</div>
+        <p>A "green score" built from card-spending categories, customer segmentation into four green levels, and models comparing them by demographics and account type.</p>
+        <div class="res">Excellence Award (Shinhan Card track)</div>
+        <div class="stack"><span>pandas</span><span>scikit-learn</span><span>CatBoost</span><span>LightGBM</span></div>
+        <div class="lk"><a href="https://github.com/jiw3026/Sinbighae">Code</a></div>
+      </article>
+
+      <article class="card" data-c="ds">
+        <div class="top"><h4>Cicada species distribution by habitat</h4><span class="yr">2022</span></div>
+        <div class="role">Team member</div>
+        <p>Time-series decomposition and diversity indices (Simpson, Shannon) to compare cicada species across urban and forest habitats, with map visualizations.</p>
+        <div class="res">1st place, AI Challenge for Biodiversity data-analysis league (SK hynix)</div>
+        <div class="stack"><span>Python</span><span>folium</span></div>
+      </article>
+
+      <article class="card" data-c="nlp ds">
+        <div class="top"><h4>Sentiment service for young investors</h4><span class="yr">2022 – 23</span></div>
+        <div class="role">Hana Financial Group Digital Power On, 1st cohort</div>
+        <p>Crawled financial text, augmented about 3,000 samples with ChatGPT, and classified investor sentiment by industry for a beginner-investor service.</p>
+        <div class="res">Excellence Award</div>
+        <div class="stack"><span>BERT</span><span>LangChain</span><span>Gradio</span></div>
+      </article>
+
+      <article class="card" data-c="nlp">
+        <div class="top"><h4>ESG classification of disclosures</h4><span class="yr">2023</span></div>
+        <div class="role">Team Octopus · team member</div>
+        <p>Parsed Korean corporate disclosures (DART) and classified sentences into E / S / G / neutral with KoBERT and KR-FinBERT for ESG evaluation.</p>
+        <div class="res">Finalist, Samjong KPMG ESG competition</div>
+        <div class="stack"><span>KoBERT</span><span>KR-FinBERT</span><span>KeyBERT</span></div>
+        <div class="lk"><a href="https://github.com/jiw3026/Judge">Parser code</a></div>
+      </article>
+
+      <article class="card" data-c="ds">
+        <div class="top"><h4>Free meal-center site selection for seniors</h4><span class="yr">2023</span></div>
+        <div class="role">Team 숙덕숙덕</div>
+        <p>Clustering, AHP and a survey combined with geocoded facility data to pick the districts in Seoul where new free meal centers are most needed, shown on a Tableau map.</p>
+        <div class="stack"><span>Python</span><span>geopy</span><span>AHP</span><span>Tableau</span></div>
+        <div class="lk"><a href="https://github.com/jiw3026/2023-2_project">Code</a></div>
+      </article>
+
+      <article class="card" data-c="nlp app">
+        <div class="top"><h4>MINGLE — chemistry chatbot</h4><span class="yr">2024</span></div>
+        <div class="role">Two-person team · back end &amp; chatbot model</div>
+        <p>A chatbot that answers questions about chemical compounds from PubChem data, with a periodic-table view.</p>
+        <div class="stack"><span>Hugging Face</span><span>Streamlit</span><span>PubChem</span></div>
+        <div class="lk"><a href="https://github.com/jiw3026/JJP8">Data</a></div>
+      </article>
+
+      <article class="card" data-c="med nlp">
+        <div class="top"><h4>Emotion-aware MBCT chatbot</h4><span class="yr">Prototype</span></div>
+        <div class="role">Personal project</div>
+        <p>Classifies the emotion in a counseling message and replies with a matching mindfulness-based cognitive therapy exercise. Trained on the AI Hub wellness conversation dataset.</p>
+        <div class="stack"><span>Transformers</span><span>Streamlit</span></div>
+        <div class="lk"><a href="https://github.com/jiw3026/Psychological_chatbot">Code</a></div>
+      </article>
+
+      <article class="card" data-c="med app">
+        <div class="top"><h4>Future Skin Care</h4><span class="yr">2023</span></div>
+        <div class="role">Team FAI · Prometheus StartUp Hackathon</div>
+        <p>Upload a skin photo, get a skin-lesion classification from a CNN trained on HAM10000, and keep a diagnosis history on a Django server.</p>
+        <div class="stack"><span>Keras</span><span>Django</span></div>
+        <div class="lk"><a href="https://github.com/jiw3026/FAI_project_server">Server code</a></div>
+      </article>
+
+      <article class="card" data-c="nlp">
+        <div class="top"><h4>Image captioning + question generation</h4><span class="yr">2022</span></div>
+        <div class="role">Team project · 2nd IPS</div>
+        <p>Generated captions for images with a Show-and-Tell model and turned them into questions with koGPT.</p>
+        <div class="res">Grand Prize, 2nd IPS (Sookmyung IT Engineering × NAVER)</div>
+        <div class="stack"><span>Show-and-Tell</span><span>koGPT</span></div>
+      </article>
+
+      <article class="card" data-c="med app">
+        <div class="top"><h4>AI home PT with pose estimation</h4><span class="yr">2023</span></div>
+        <div class="role">Two-person team</div>
+        <p>Pose estimation on workout video and a sequence model that checks exercise form, served through a small web app.</p>
+        <div class="stack"><span>HRNet</span><span>LSTM / GRU</span><span>Flask</span></div>
+      </article>
+
+      <article class="card" data-c="app">
+        <div class="top"><h4>Weather's Noonsong (날씨의 눈송)</h4><span class="yr">SOLUX 28th</span></div>
+        <div class="role">Team 쵸파 · data analysis</div>
+        <p>A web service that shows real-time weather near Sookmyung Women's University and suggests an outfit for the temperature.</p>
+        <div class="stack"><span>Spring Boot</span><span>HTML / CSS</span><span>MySQL</span></div>
+        <div class="lk"><a href="https://github.com/jiw3026/28th_1_Chopa_weather-s-noonsong">Code</a></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="alt">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="two">
+      <div>
+        <h3 style="margin-top:0">Research &amp; industry</h3>
+        <ul class="tl">
+          <li><div class="when">Mar 2025 – present</div><div class="what">M.S. researcher</div><div class="where">LAMDA Lab, Sungkyunkwan University</div></li>
+          <li><div class="when">Nov 2024 – present</div><div class="what">Researcher</div><div class="where">CiKLux · healthcare &amp; clinical AI</div></li>
+          <li><div class="when">May – Oct 2024</div><div class="what">Industry–academia project</div><div class="where">Automess Telstar × Sookmyung SW-Centered University</div><div class="note">License-plate recognition and LiDAR point-cloud basics</div></li>
+          <li><div class="when">Mar 2024 –</div><div class="what">Research intern</div><div class="where">DCC Lab (Distributed Computing &amp; Cloud), Sookmyung Women's University</div></li>
+          <li><div class="when">Nov 2023 – May 2024</div><div class="what">Research intern, AI team</div><div class="where">Daewoong Pharmaceutical</div><div class="note">Diet recipe generation and meal recommendation</div></li>
+          <li><div class="when">Jun – Sep 2023</div><div class="what">Research intern</div><div class="where">Computer Science &amp; Engineering, Yonsei University</div></li>
+          <li><div class="when">Jun – Aug 2022</div><div class="what">Student researcher</div><div class="where">Soft Foundry Institute, Seoul National University</div><div class="note">WE-MEET AI-Bio Fabrication project</div></li>
+          <li><div class="when">Sep 2020 – Mar 2021</div><div class="what">Student researcher</div><div class="where">ISi Lab, Graduate School of Information, Yonsei University</div><div class="note">Smart City Challenge (Songdo, Incheon), Ministry of Land, Infrastructure and Transport</div></li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="margin-top:0">Talks, teaching &amp; community</h3>
+        <ul class="tl">
+          <li><div class="when">2025</div><div class="what">Speaker, MongoDB Korea Meetup</div><div class="note">Using MongoDB in the medical domain</div></li>
+          <li><div class="when">May 2026</div><div class="what">Practice coach, FastCampus</div><div class="note">Claude Code course for corporate teams</div></li>
+          <li><div class="when">Jul 2025 – Feb 2026</div><div class="what">Coach, Yonsei AX Coding Camp</div><div class="note">RAG services, AI agents with n8n and the OpenAI API, Python with ChatGPT</div></li>
+          <li><div class="when">May – Aug 2023</div><div class="what">Linear algebra mentor, SOLUX</div><div class="note">Sookmyung's central programming club</div></li>
+          <li><div class="when">May 2023</div><div class="what">Practice coach, FastCampus B2B course</div></li>
+          <li><div class="when">Sep – Dec 2022</div><div class="what">Python practice tutor</div><div class="note">Logical Thinking and Software, Sookmyung Women's University</div></li>
+          <li><div class="when">Nov 2021 – Mar 2022</div><div class="what">Processing coding mentor</div><div class="note">Midam Scholarship Foundation, Ulsan</div></li>
+          <li><div class="when">Community</div><div class="what">OUTTA</div><div class="note">Member of a non-profit AI education community</div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="honors">
+  <div class="wrap">
+    <h2>Honors &amp; awards</h2>
+    <div class="two">
+      <ul class="hon">
+        <li><span class="y">2026</span><span>Minister of Oceans and Fisheries Award<br><span class="o">2026 Ocean Science AI × Big Data Competition</span></span></li>
+        <li><span class="y">2026</span><span>Seoul RISE Scholarship<br><span class="o">Sungkyunkwan University (also 2025)</span></span></li>
+        <li><span class="y">2025</span><span>Graduate Convergence Research ESG Poster Competition<br><span class="o">Sungkyunkwan University</span></span></li>
+        <li><span class="y">2024</span><span>Council Chair's Award<br><span class="o">National Research Foundation of Korea &amp; Innovation-Sharing Universities</span></span></li>
+        <li><span class="y">2023</span><span>Encouragement Award — NLP-based voice-phishing prevention<br><span class="o">Korea IT Women Enterprise Association</span></span></li>
+        <li><span class="y">2023</span><span>Excellence Award, Digital Power On (1st cohort)<br><span class="o">Hana Financial Group</span></span></li>
+      </ul>
+      <ul class="hon">
+        <li><span class="y">2023</span><span>Finalist, Samjong KPMG ESG competition<br><span class="o">Team Octopus</span></span></li>
+        <li><span class="y">2022</span><span>1st Place, AI Challenge for Biodiversity — data-analysis league<br><span class="o">SK hynix</span></span></li>
+        <li><span class="y">2022</span><span>Excellence Award (Shinhan Card track), 1st Shinhan Big Data Hackathon<br><span class="o">Shinhan Financial Group</span></span></li>
+        <li><span class="y">2022</span><span>Grand Prize, 2nd IPS<br><span class="o">Sookmyung IT Engineering × NAVER</span></span></li>
+        <li><span class="y">2022</span><span>Sookmyung Future Talent Scholarship<br><span class="o">Sookmyung Women's University</span></span></li>
+        <li><span class="y">—</span><span>Excellence Award, Sookmyung × Kyushu University Hackathon<br><span class="o">Team Hackyusook</span></span></li>
+      </ul>
+    </div>
+
+    <h3>Skills</h3>
+    <div class="skills">
+      <div><b>Languages</b><span>Python, SQL (MySQL), R, SPSS; Java and JavaScript for app work</span></div>
+      <div><b>ML / DL</b><span>PyTorch, Hugging Face, scikit-learn, TensorFlow, LangChain</span></div>
+      <div><b>Apps &amp; data</b><span>Streamlit, Django, Flask, MongoDB, Elasticsearch, Tableau</span></div>
+      <div><b>Certificates &amp; language</b><span>Social Survey Analyst Lv.2, ADsP, SQLD · TOEIC 955, OPIc IH</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="alt contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p class="lead" style="margin:0 auto">I'm happy to talk about medical and multimodal AI, anomaly detection, or collaboration.</p>
+    <div class="btns">
+      <a class="btn" href="mailto:energ.onee@gmail.com">energ.onee@gmail.com</a>
+      <a class="btn" href="https://scholar.google.com/citations?user=JDl1kOsAAAAJ">Google Scholar</a>
+      <a class="btn" href="https://github.com/jiw3026">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Roseanne Jiwon Park · Seoul, Korea</footer>
+
+<script>
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on');
+  const f=b.dataset.f;
+  document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hide',f!=='all'&&!c.dataset.c.split(' ').includes(f)));
+}));
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));
+const secs=[...document.querySelectorAll('section[id]')];
+addEventListener('scroll',()=>{
+  let cur='';secs.forEach(s=>{if(scrollY>=s.offsetTop-90)cur=s.id});
+  document.querySelectorAll('.links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur));
+},{passive:true});
+</script>
+</body>
+</html>
