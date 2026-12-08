@@ -24,7 +24,6 @@ a{color:var(--blue);text-decoration:none}
 a:hover{text-decoration:underline}
 .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
 
-/* nav */
 nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
 .brand{font-family:var(--serif);font-weight:700;font-size:19px;color:var(--navy)}
@@ -34,10 +33,9 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .links a:hover,.links a.on{color:var(--navy);text-decoration:none}
 .menu{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:14px;color:var(--navy)}
 
-/* hero */
 header.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--blue) 100%);color:#fff}
-.hero .wrap{display:grid;grid-template-columns:150px 1fr;gap:36px;align-items:center;padding-top:64px;padding-bottom:64px}
-.mono{width:150px;height:150px;border-radius:50%;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.35);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:54px;font-weight:600;letter-spacing:1px}
+.hero .wrap{display:grid;grid-template-columns:170px 1fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:64px}
+.photo{width:170px;height:170px;border-radius:50%;object-fit:cover;border:3px solid rgba(255,255,255,.55);box-shadow:0 10px 30px rgba(0,0,0,.25);background:#dfe7ee}
 .hero h1{font-family:var(--serif);font-size:44px;line-height:1.15;margin:0 0 6px;font-weight:700}
 .hero .ko{white-space:nowrap;display:inline-block;font-size:18px;opacity:.8;margin-left:6px;font-weight:400}
 .hero .role{font-size:17px;opacity:.92;margin:0 0 14px}
@@ -47,14 +45,12 @@ header.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--blue) 100%);c
 .btn:hover{background:rgba(255,255,255,.14);text-decoration:none}
 .btn svg{width:16px;height:16px;fill:currentColor}
 
-/* sections */
 section{padding:64px 0;border-bottom:1px solid var(--line)}
 section.alt{background:var(--soft)}
 h2{font-family:var(--serif);font-size:30px;color:var(--navy);margin:0 0 8px;font-weight:700}
 .lead{color:var(--muted);margin:0 0 32px;max-width:720px}
 h3{font-family:var(--serif);font-size:20px;color:var(--navy);margin:32px 0 14px}
 
-/* about */
 .about{display:grid;grid-template-columns:1.5fr 1fr;gap:40px}
 .about p{margin:0 0 14px}
 .focus{display:grid;gap:12px}
@@ -64,14 +60,13 @@ h3{font-family:var(--serif);font-size:20px;color:var(--navy);margin:32px 0 14px}
 .edu{margin-top:18px;font-size:14.5px}
 .edu div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px dashed var(--line)}
 .edu small{color:var(--muted);white-space:nowrap}
+.edu .sub{display:block;color:var(--muted);font-size:13.5px}
 
-/* news */
 .news{list-style:none;margin:0;padding:0}
 .news li{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
 .news li:last-child{border-bottom:0}
 .news time{font-weight:600;color:var(--blue);font-size:14px}
 
-/* pubs */
 .pub{display:grid;grid-template-columns:170px 1fr;gap:22px;padding:22px 0;border-bottom:1px solid var(--line)}
 .pub:last-child{border-bottom:0}
 .venue{font-weight:600;color:var(--navy);font-size:14px}
@@ -91,27 +86,24 @@ h3{font-family:var(--serif);font-size:20px;color:var(--navy);margin:32px 0 14px}
 .compact li:last-child{border-bottom:0}
 .compact .v{color:var(--muted)}
 
-/* projects */
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
-.filters button{font-family:var(--sans);font-size:13.5px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer}
-.filters button.on{background:var(--navy);border-color:var(--navy);color:#fff}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
-.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;transition:box-shadow .15s,transform .15s}
-.card:hover{box-shadow:0 8px 24px rgba(11,37,69,.08);transform:translateY(-2px)}
-.card .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:6px}
-.card .yr{font-size:12.5px;color:var(--muted);white-space:nowrap}
-.card h4{font-family:var(--serif);font-size:18px;margin:0;color:var(--navy);line-height:1.3}
-.card .role{font-size:13px;color:var(--blue);font-weight:600;margin:4px 0 8px}
-.card p{font-size:14.5px;margin:0 0 12px;flex:1}
-.card .stack{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
-.card .stack span{font-size:12px;background:var(--soft);border:1px solid var(--line);border-radius:5px;padding:1px 7px;color:var(--muted)}
-.card .res{font-size:13px;color:#8A6100;background:#FFF8E6;border-radius:6px;padding:5px 9px;margin-bottom:12px}
-.card.hide{display:none}
+.groups{display:grid;gap:20px}
+.group{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 28px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.group h4{font-family:var(--serif);font-size:21px;color:var(--navy);margin:0 0 8px;line-height:1.3}
+.group .sum{font-size:15px;margin:0 0 14px}
+.group .take{font-size:14.5px;color:var(--ink);background:var(--sky);border-radius:10px;padding:12px 14px;margin:0 0 14px}
+.group .take b{color:var(--blue);display:block;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px}
+.stack{display:flex;flex-wrap:wrap;gap:6px}
+.stack span{font-size:12px;background:var(--soft);border:1px solid var(--line);border-radius:5px;padding:1px 7px;color:var(--muted)}
+.plist{list-style:none;margin:0;padding:0;font-size:14.5px}
+.plist li{padding:9px 0;border-bottom:1px dashed var(--line)}
+.plist li:last-child{border-bottom:0}
+.plist b{color:var(--ink)}
+.plist .y{color:var(--muted);font-size:13px}
+.plist .aw{color:#8A6100;font-size:13px;font-weight:600}
 
-/* timeline */
 .tl{position:relative;margin:0;padding:0 0 0 22px;list-style:none}
 .tl:before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:var(--line)}
-.tl li{position:relative;padding:0 0 22px}
+.tl li{position:relative;padding:0 0 20px}
 .tl li:before{content:"";position:absolute;left:-22px;top:7px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--blue)}
 .tl .when{font-size:13px;color:var(--muted)}
 .tl .what{font-weight:600;color:var(--navy)}
@@ -119,20 +111,17 @@ h3{font-family:var(--serif);font-size:20px;color:var(--navy);margin:32px 0 14px}
 .tl .note{font-size:14px;color:var(--muted)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
 
-/* honors */
 .hon{list-style:none;padding:0;margin:0}
 .hon li{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
 .hon li:last-child{border-bottom:0}
 .hon .y{font-weight:600;color:var(--blue)}
 .hon .o{color:var(--muted);font-size:13.5px}
 
-/* skills */
 .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
 .skills div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
 .skills b{display:block;color:var(--navy);margin-bottom:6px;font-size:14px}
 .skills span{font-size:14px;color:var(--muted)}
 
-/* contact */
 .contact{text-align:center}
 .contact .btns{justify-content:center;margin-top:18px}
 .contact .btn{color:var(--navy);border-color:var(--line);background:#fff}
@@ -144,10 +133,10 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
   .links.open{display:flex}
   .links a{padding:12px 24px;border-top:1px solid var(--line)}
   .menu{display:block}
-  .hero .wrap{grid-template-columns:1fr;text-align:left;gap:20px;padding-top:44px;padding-bottom:44px}
-  .mono{width:96px;height:96px;font-size:34px}
+  .hero .wrap{grid-template-columns:1fr;gap:20px;padding-top:44px;padding-bottom:44px}
+  .photo{width:112px;height:112px}
   .hero h1{font-size:34px}
-  .about,.two{grid-template-columns:1fr}
+  .about,.two,.group{grid-template-columns:1fr}
   .pub{grid-template-columns:1fr;gap:6px}
   .news li{grid-template-columns:80px 1fr}
 }
@@ -164,6 +153,7 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
       <a href="#publications">Publications</a>
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
+      <a href="#teaching">Teaching</a>
       <a href="#honors">Honors</a>
       <a href="#contact">Contact</a>
     </div>
@@ -172,7 +162,7 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
 
 <header class="hero" id="top">
   <div class="wrap">
-    <div class="mono" aria-hidden="true">RP</div>
+    <img class="photo" src="data:image/jpeg;base64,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" alt="Portrait of Roseanne Jiwon Park">
     <div>
       <h1>Roseanne Jiwon Park<span class="ko">박지원</span></h1>
       <p class="role">M.S. researcher, Applied Artificial Intelligence · Sungkyunkwan University (LAMDA Lab)</p>
@@ -193,11 +183,12 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
     <div class="about">
       <div>
         <p>I am an M.S. researcher in the Department of Applied Artificial Intelligence at <b>Sungkyunkwan University</b>, advised by <b>Prof. Hayoung Oh</b> in the LAMDA Lab (Learning and Mining from Multimodal DAtaset).</p>
-        <p>I came to AI from <b>statistics</b>. During my B.S. at Sookmyung Women's University I took on applied projects in finance, public data and NLP, then worked on recipe generation and diet recommendation in the AI team at <b>Daewoong Pharmaceutical</b>. I am now also a researcher at <b>CiKLux</b>, a healthcare and clinical company.</p>
+        <p>I came to AI from <b>statistics</b>. As an undergraduate I combined statistics, IT engineering and big-data analytics, worked on applied projects in finance, public data and NLP, and joined the AI team at <b>Daewoong Pharmaceutical</b> for recipe generation and diet recommendation. I am now also a researcher at <b>CiKLux</b>, a healthcare and clinical company.</p>
         <p>My work is application-driven. If the data is medical or multimodal (chest X-rays, clinical records, sensor streams, images with text), I want to work with it. I also build datasets and models for industrial inspection, and I care about whether a model should answer at all: selective prediction, calibration and evidence checking.</p>
         <div class="edu">
           <div><span><b>M.S., Applied Artificial Intelligence</b> — Sungkyunkwan University</span><small>2025 – present</small></div>
-          <div><span><b>B.S., Statistics · IT Engineering</b> (double major), Big Data Analytics (interdisciplinary) — Sookmyung Women's University</span><small>2020 – 2025</small></div>
+          <div><span><b>B.S., Sookmyung Women's University</b><span class="sub">Statistics (intensive major) · IT Engineering (double major) · Big Data Analytics (interdisciplinary major)</span></span><small>2020 – 2025</small></div>
+          <div><span><b>Summer Session, UC Berkeley</b><span class="sub">Computer science and economics courses</span></span><small>Jun – Aug 2022</small></div>
         </div>
       </div>
       <div class="focus">
@@ -215,7 +206,7 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
       <li><time>Oct 2026</time><span>Co-authored <b>SPHERE</b> presented at <b>IEEE ISMAR 2026</b>.</span></li>
       <li><time>Aug 2026</time><span>Poster on MLLM-generated clinical knowledge claims at <b>KDD 2026</b>.</span></li>
       <li><time>Jun 2026</time><span><b>BatterySurAD</b> presented as an <b>oral</b> at <b>PAKDD 2026</b>.</span></li>
-      <li><time>Nov 2025</time><span><b>MAMBA-PAD</b> poster at the <b>ICDM 2025</b> OWAD workshop — <a href="https://youtu.be/CD0IHh44LxQ">watch the talk</a>.</span></li>
+      <li><time>Nov 2025</time><span>Spoke at the <b>MongoDB Korea Meetup</b> on using MongoDB in the medical domain, and presented the <b>MAMBA-PAD</b> poster at the ICDM 2025 OWAD workshop — <a href="https://youtu.be/CD0IHh44LxQ">watch the talk</a>.</span></li>
     </ul>
   </div>
 </section>
@@ -230,7 +221,7 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
       <div>
         <div class="t">Confidence Is Not Evidence: TAESAN for Evidence-Aware Selective Prediction in Chest X-Rays</div>
         <div class="a"><b>Jiwon Park</b>, Hayoung Oh</div>
-        <div class="d">A chest X-ray classifier should abstain when its confidence is not backed by image evidence. TAESAN ties the abstention decision to evidence grounding, not to the softmax score alone.</div>
+        <div class="d">Confidence-only selection still lets through predictions whose Grad-CAM evidence does not hold up. TAESAN audits accepted chest X-ray predictions with perturbation-tested evidence and reduces this exposure at the same coverage.</div>
         <div class="lk"><a href="https://github.com/jiw3026/TAESAN-Confidence-is-NOT-Evidence-Evidence-Aware-Selective-Prediction-in-Chest-X-Rays">Code</a></div>
       </div>
     </div>
@@ -290,9 +281,10 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
       </div>
     </div>
 
-    <h3>Journal &amp; domestic conferences (Korea)</h3>
+    <h3>Journal, domestic conferences &amp; posters (Korea)</h3>
     <ul class="compact">
       <li>Hyeonmin Lee, <b>Jiwon Park</b>, Hayoung Oh. DynaMix-T: 텍스트 표현 학습 성능 향상을 위한 동적 보간 기법의 제안. <span class="v">Journal of the Korea Institute of Information and Communication Engineering (JKIICE)</span></li>
+      <li><b>박지원</b>. AI는 왜 틀리는가 — 데이터 편향 제거와 책임 귀속을 통한 의료 AI 신뢰 거버넌스 설계. <span class="v">SKKU Graduate Convergence Research · ESG Poster Competition, 2025 — Excellence Award</span></li>
       <li><b>박지원</b>, 김승주, 김지현, 신현정. 실시간 데이터의 패턴 처리 기법. <span class="v">Korean Society for Internet Information (KSII), 2024</span></li>
       <li>김지현, 김승주, <b>박지원</b>, 신현정. 에너지 관리 시스템 데이터 기반 화재 위험 감지 알고리즘 비교 분석. <span class="v">Korean Institute of Information Scientists and Engineers (KIISE), 2024</span></li>
       <li>김승주, 김지현, <b>박지원</b>, 신현정. 화재 위험 관리: 서버 사이드 애플리케이션의 CI/CD. <span class="v">KSII, 2024</span></li>
@@ -310,144 +302,84 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
 <section id="projects">
   <div class="wrap">
     <h2>Projects</h2>
-    <p class="lead">Applied and team projects outside of papers — hackathons, industry collaborations and things I built to learn. Smaller experiments live in <a href="https://github.com/jiw3026/explorations">explorations</a>.</p>
-    <div class="filters" role="group" aria-label="Filter projects">
-      <button class="on" data-f="all">All</button>
-      <button data-f="med">Medical &amp; health</button>
-      <button data-f="nlp">NLP &amp; LLM</button>
-      <button data-f="ts">Time series &amp; anomaly</button>
-      <button data-f="ds">Data science</button>
-      <button data-f="app">Apps &amp; systems</button>
-    </div>
-    <div class="grid">
+    <p class="lead">Beyond papers, I've built things across a few recurring themes. Here is what I tried in each, what I took away, and the tools I used. Small experiments and course work live in <a href="https://github.com/jiw3026/explorations">explorations</a>.</p>
+    <div class="groups">
 
-      <article class="card" data-c="nlp app">
-        <div class="top"><h4>AI voice-phishing detection</h4><span class="yr">2023</span></div>
-        <div class="role">Team lead · language-model training</div>
-        <p>Call audio goes through speech-to-text into fine-tuned Korean language models, and the result is shown as a real-time alert on a web page and a Raspberry Pi LED.</p>
-        <div class="res">Encouragement Award, Korea IT Women Enterprise Association · ACK 2023 paper</div>
-        <div class="stack"><span>KoBigBird</span><span>DeBERTa</span><span>AWS Transcribe</span><span>Flask</span><span>Raspberry Pi</span></div>
-        <div class="lk"><a href="https://github.com/Voice-Phishing-Prevention-Project">GitHub org</a></div>
+      <article class="group">
+        <div>
+          <h4>Medical &amp; health services</h4>
+          <p class="sum">Taking a model past the notebook: eye-disease classification on OCT images served to clinicians, skin-lesion classification with a diagnosis history, pose-based exercise feedback, a mindfulness chatbot, and platform work for a lab mental-health project.</p>
+          <p class="take"><b>What I took away</b>Health data changes shape often and carries patient information, so storage design and what is shown on screen matter as much as accuracy.</p>
+          <div class="stack"><span>PyTorch</span><span>Keras</span><span>Django</span><span>Next.js</span><span>Flask</span><span>MongoDB</span><span>MySQL</span><span>AWS EC2</span></div>
+        </div>
+        <ul class="plist">
+          <li><b>Mindrium</b> — platform for a mental-health self-care service (lab national project) <span class="y">· 2025.03–12, 2026.05–08</span></li>
+          <li><b>AEYE</b> — OCT eye-disease diagnosis web <span class="y">· 2024</span> · <a href="https://github.com/2024-Hanium-A-EYE">org</a></li>
+          <li><b>Future Skin Care</b> — HAM10000 skin-lesion CNN + Django server <span class="y">· 2023</span> · <a href="https://github.com/jiw3026/FAI_project_server">code</a></li>
+          <li><b>AI home PT</b> — HRNet pose estimation + LSTM/GRU form check <span class="y">· 2023</span></li>
+          <li><b>MBCT chatbot</b> — emotion classifier mapped to mindfulness exercises <span class="y">· prototype</span> · <a href="https://github.com/jiw3026/Psychological_chatbot">code</a></li>
+        </ul>
       </article>
 
-      <article class="card" data-c="med nlp app">
-        <div class="top"><h4>Recipe generation &amp; diet recommendation</h4><span class="yr">2023 – 24</span></div>
-        <div class="role">Daewoong Pharmaceutical AI Scholarship · data &amp; UI</div>
-        <p>A recipe search and generation assistant for an in-house diet service: a recipe corpus of about 210K items, LLM-based recipe transformation, and dish-image generation. I built the external recipe data and the Streamlit screens.</p>
-        <div class="stack"><span>Elasticsearch</span><span>GPT-3.5</span><span>Stable Diffusion</span><span>Streamlit</span><span>AWS EC2</span></div>
-        <div class="lk"><a href="https://github.com/jiw3026/image_wellda">Image-generation code</a></div>
+      <article class="group">
+        <div>
+          <h4>Language models &amp; LLM apps</h4>
+          <p class="sum">Korean text classification on small, imbalanced data; retrieval and generation with LLMs; and preference tuning. Voice-phishing detection from call transcripts, ESG sentence classification, investor sentiment, recipe generation, a chemistry chatbot and MBTI-style persona tuning with DPO.</p>
+          <p class="take"><b>What I took away</b>With little labeled data, augmentation and careful splits mattered more than the choice of model, and an LLM feature only helps when the retrieval behind it is clean.</p>
+          <div class="stack"><span>KoBigBird</span><span>KoBERT</span><span>DeBERTa</span><span>Hugging Face</span><span>TRL / DPO</span><span>LangChain</span><span>GPT API</span><span>Elasticsearch</span><span>Streamlit</span></div>
+        </div>
+        <ul class="plist">
+          <li><b>AI voice-phishing detection</b> — STT → Korean LMs → real-time alert <span class="y">· 2023</span> <span class="aw">· KITWA Encouragement Award</span> · <a href="https://github.com/Voice-Phishing-Prevention-Project">org</a></li>
+          <li><b>Recipe generation &amp; diet recommendation</b> — Daewoong AI Scholarship, ~210K-recipe search + LLM <span class="y">· 2023–24</span></li>
+          <li><b>ESG classification of disclosures</b> — DART parsing + KoBERT / KR-FinBERT <span class="y">· 2023</span> <span class="aw">· Samjong KPMG finalist</span></li>
+          <li><b>Investor sentiment service</b> — ChatGPT augmentation + LangChain chatbot <span class="y">· 2022–23</span> <span class="aw">· Hana Digital Power On Excellence Award</span></li>
+          <li><b>Chemistry chatbot</b> — PubChem compound search + periodic-table view <span class="y">· 2024</span></li>
+          <li><b>Persona chatbot with DPO</b> — OUTTA bootcamp, MBTI preference data <span class="y">· 2025</span></li>
+          <li><b>Image captioning + question generation</b> — Show-and-Tell + koGPT <span class="y">· 2022</span> <span class="aw">· 2nd IPS Grand Prize</span></li>
+        </ul>
       </article>
 
-      <article class="card" data-c="med app">
-        <div class="top"><h4>AEYE — OCT eye-disease diagnosis web</h4><span class="yr">2024</span></div>
-        <div class="role">Hanium program team project</div>
-        <p>A web service for clinicians that classifies eye diseases from OCT images, deployed on AWS.</p>
-        <div class="stack"><span>Django</span><span>Next.js</span><span>MySQL</span><span>Nginx</span><span>AWS EC2</span></div>
-        <div class="lk"><a href="https://github.com/2024-Hanium-A-EYE">GitHub org</a></div>
+      <article class="group">
+        <div>
+          <h4>Time series, IoT &amp; industrial data</h4>
+          <p class="sum">Streaming and sensor data from homes and factories: real-time power patterns for fire-risk monitoring, license-plate recognition and LiDAR basics in an industry–academia project, and time-series augmentation and labeling for an industrial PoC.</p>
+          <p class="take"><b>What I took away</b>Real-time models live or die on memory and latency, and industrial data needs labeling rules agreed before any model is trained.</p>
+          <div class="stack"><span>PyTorch</span><span>Emformer</span><span>Cached Transformer</span><span>scikit-learn</span><span>OpenCV</span><span>PointNet</span></div>
+        </div>
+        <ul class="plist">
+          <li><b>Real-time power-pattern modeling for fire risk</b> — Cached Transformer vs Emformer, plus fire-risk classifiers <span class="y">· 2024</span> · <a href="https://github.com/Wiset-MJJ">org</a></li>
+          <li><b>Industrial PoC</b> — time-series data augmentation and labeling <span class="y">· 2025</span></li>
+          <li><b>Industry–academia project</b> — license-plate detection, LiDAR point clouds <span class="y">· 2024</span></li>
+        </ul>
       </article>
 
-      <article class="card" data-c="med app">
-        <div class="top"><h4>Mindrium platform</h4><span class="yr">Lab project</span></div>
-        <div class="role">National research project · platform development</div>
-        <p>Platform work for a mental-health self-care service built in my lab's national research project. Using MongoDB for medical-domain data led to my talk at the first MongoDB Korea Meetup.</p>
-        <div class="stack"><span>MongoDB</span></div>
+      <article class="group">
+        <div>
+          <h4>Data analysis with public &amp; business data</h4>
+          <p class="sum">Where I started, as a statistics major: defining a metric, testing it, and showing it as a map or a dashboard. Card spending, biodiversity surveys, senior welfare facilities, minimum-wage effects and city transit.</p>
+          <p class="take"><b>What I took away</b>A clear, defensible metric persuades more than a complex model, and a good map or chart is half of the answer.</p>
+          <div class="stack"><span>pandas</span><span>scikit-learn</span><span>R</span><span>SPSS</span><span>Tableau</span><span>folium</span><span>geopy</span></div>
+        </div>
+        <ul class="plist">
+          <li><b>Green-consumption score from card data</b> <span class="y">· 2022</span> <span class="aw">· Shinhan Big Data Hackathon Excellence Award</span> · <a href="https://github.com/jiw3026/Sinbighae">code</a></li>
+          <li><b>Cicada species distribution by habitat</b> <span class="y">· 2022</span> <span class="aw">· 1st, AI Challenge for Biodiversity</span></li>
+          <li><b>Free meal-center site selection for seniors</b> — clustering + AHP + geocoding <span class="y">· 2023</span> · <a href="https://github.com/jiw3026/2023-2_project">code</a></li>
+          <li><b>Effects of minimum-wage increases</b> — regression analysis in R <span class="y">· 2022</span></li>
+          <li><b>Songdo multimodal transit</b> — survey analysis, Smart City Challenge <span class="y">· 2020</span></li>
+        </ul>
       </article>
 
-      <article class="card" data-c="ts app">
-        <div class="top"><h4>Real-time power-pattern modeling for fire risk</h4><span class="yr">2024</span></div>
-        <div class="role">WISET team · first-author paper on my part</div>
-        <p>Streaming appliance-power data for fire-risk monitoring. I implemented and compared a Cached Transformer and Emformer for real-time pattern processing, and presented the team's results.</p>
-        <div class="stack"><span>PyTorch</span><span>Emformer</span><span>Cached Transformer</span></div>
-        <div class="lk"><a href="https://github.com/Wiset-MJJ">GitHub org</a></div>
-      </article>
-
-      <article class="card" data-c="ds">
-        <div class="top"><h4>Green-consumption scoring from card data</h4><span class="yr">2022</span></div>
-        <div class="role">Team 신빅해 · Shinhan Big Data Hackathon</div>
-        <p>A "green score" built from card-spending categories, customer segmentation into four green levels, and models comparing them by demographics and account type.</p>
-        <div class="res">Excellence Award (Shinhan Card track)</div>
-        <div class="stack"><span>pandas</span><span>scikit-learn</span><span>CatBoost</span><span>LightGBM</span></div>
-        <div class="lk"><a href="https://github.com/jiw3026/Sinbighae">Code</a></div>
-      </article>
-
-      <article class="card" data-c="ds">
-        <div class="top"><h4>Cicada species distribution by habitat</h4><span class="yr">2022</span></div>
-        <div class="role">Team member</div>
-        <p>Time-series decomposition and diversity indices (Simpson, Shannon) to compare cicada species across urban and forest habitats, with map visualizations.</p>
-        <div class="res">1st place, AI Challenge for Biodiversity data-analysis league (SK hynix)</div>
-        <div class="stack"><span>Python</span><span>folium</span></div>
-      </article>
-
-      <article class="card" data-c="nlp ds">
-        <div class="top"><h4>Sentiment service for young investors</h4><span class="yr">2022 – 23</span></div>
-        <div class="role">Hana Financial Group Digital Power On, 1st cohort</div>
-        <p>Crawled financial text, augmented about 3,000 samples with ChatGPT, and classified investor sentiment by industry for a beginner-investor service.</p>
-        <div class="res">Excellence Award</div>
-        <div class="stack"><span>BERT</span><span>LangChain</span><span>Gradio</span></div>
-      </article>
-
-      <article class="card" data-c="nlp">
-        <div class="top"><h4>ESG classification of disclosures</h4><span class="yr">2023</span></div>
-        <div class="role">Team Octopus · team member</div>
-        <p>Parsed Korean corporate disclosures (DART) and classified sentences into E / S / G / neutral with KoBERT and KR-FinBERT for ESG evaluation.</p>
-        <div class="res">Finalist, Samjong KPMG ESG competition</div>
-        <div class="stack"><span>KoBERT</span><span>KR-FinBERT</span><span>KeyBERT</span></div>
-        <div class="lk"><a href="https://github.com/jiw3026/Judge">Parser code</a></div>
-      </article>
-
-      <article class="card" data-c="ds">
-        <div class="top"><h4>Free meal-center site selection for seniors</h4><span class="yr">2023</span></div>
-        <div class="role">Team 숙덕숙덕</div>
-        <p>Clustering, AHP and a survey combined with geocoded facility data to pick the districts in Seoul where new free meal centers are most needed, shown on a Tableau map.</p>
-        <div class="stack"><span>Python</span><span>geopy</span><span>AHP</span><span>Tableau</span></div>
-        <div class="lk"><a href="https://github.com/jiw3026/2023-2_project">Code</a></div>
-      </article>
-
-      <article class="card" data-c="nlp app">
-        <div class="top"><h4>MINGLE — chemistry chatbot</h4><span class="yr">2024</span></div>
-        <div class="role">Two-person team · back end &amp; chatbot model</div>
-        <p>A chatbot that answers questions about chemical compounds from PubChem data, with a periodic-table view.</p>
-        <div class="stack"><span>Hugging Face</span><span>Streamlit</span><span>PubChem</span></div>
-        <div class="lk"><a href="https://github.com/jiw3026/JJP8">Data</a></div>
-      </article>
-
-      <article class="card" data-c="med nlp">
-        <div class="top"><h4>Emotion-aware MBCT chatbot</h4><span class="yr">Prototype</span></div>
-        <div class="role">Personal project</div>
-        <p>Classifies the emotion in a counseling message and replies with a matching mindfulness-based cognitive therapy exercise. Trained on the AI Hub wellness conversation dataset.</p>
-        <div class="stack"><span>Transformers</span><span>Streamlit</span></div>
-        <div class="lk"><a href="https://github.com/jiw3026/Psychological_chatbot">Code</a></div>
-      </article>
-
-      <article class="card" data-c="med app">
-        <div class="top"><h4>Future Skin Care</h4><span class="yr">2023</span></div>
-        <div class="role">Team FAI · Prometheus StartUp Hackathon</div>
-        <p>Upload a skin photo, get a skin-lesion classification from a CNN trained on HAM10000, and keep a diagnosis history on a Django server.</p>
-        <div class="stack"><span>Keras</span><span>Django</span></div>
-        <div class="lk"><a href="https://github.com/jiw3026/FAI_project_server">Server code</a></div>
-      </article>
-
-      <article class="card" data-c="nlp">
-        <div class="top"><h4>Image captioning + question generation</h4><span class="yr">2022</span></div>
-        <div class="role">Team project · 2nd IPS</div>
-        <p>Generated captions for images with a Show-and-Tell model and turned them into questions with koGPT.</p>
-        <div class="res">Grand Prize, 2nd IPS (Sookmyung IT Engineering × NAVER)</div>
-        <div class="stack"><span>Show-and-Tell</span><span>koGPT</span></div>
-      </article>
-
-      <article class="card" data-c="med app">
-        <div class="top"><h4>AI home PT with pose estimation</h4><span class="yr">2023</span></div>
-        <div class="role">Two-person team</div>
-        <p>Pose estimation on workout video and a sequence model that checks exercise form, served through a small web app.</p>
-        <div class="stack"><span>HRNet</span><span>LSTM / GRU</span><span>Flask</span></div>
-      </article>
-
-      <article class="card" data-c="app">
-        <div class="top"><h4>Weather's Noonsong (날씨의 눈송)</h4><span class="yr">SOLUX 28th</span></div>
-        <div class="role">Team 쵸파 · data analysis</div>
-        <p>A web service that shows real-time weather near Sookmyung Women's University and suggests an outfit for the temperature.</p>
-        <div class="stack"><span>Spring Boot</span><span>HTML / CSS</span><span>MySQL</span></div>
-        <div class="lk"><a href="https://github.com/jiw3026/28th_1_Chopa_weather-s-noonsong">Code</a></div>
+      <article class="group">
+        <div>
+          <h4>Web &amp; app building</h4>
+          <p class="sum">Small full-stack services built in clubs and hackathons, usually with me on data, features or the back end.</p>
+          <p class="take"><b>What I took away</b>Shipping something people can click on, even a small one, is the fastest way to find out what the data or model is missing.</p>
+          <div class="stack"><span>Spring Boot</span><span>Django</span><span>HTML / CSS</span><span>MySQL</span></div>
+        </div>
+        <ul class="plist">
+          <li><b>Campus app for freshmen</b> — random chat and detailed service features <span class="y">· 2020</span> <span class="aw">· Sookmyung × Kyushu Hackathon Excellence Award</span></li>
+          <li><b>Weather's Noonsong</b> — weather-based outfit suggestions near campus <span class="y">· SOLUX</span> · <a href="https://github.com/jiw3026/28th_1_Chopa_weather-s-noonsong">code</a></li>
+        </ul>
       </article>
 
     </div>
@@ -459,68 +391,98 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
     <h2>Experience</h2>
     <div class="two">
       <div>
-        <h3 style="margin-top:0">Research &amp; industry</h3>
+        <h3 style="margin-top:0">Research</h3>
         <ul class="tl">
-          <li><div class="when">Mar 2025 – present</div><div class="what">M.S. researcher</div><div class="where">LAMDA Lab, Sungkyunkwan University</div></li>
-          <li><div class="when">Nov 2024 – present</div><div class="what">Researcher</div><div class="where">CiKLux · healthcare &amp; clinical AI</div></li>
-          <li><div class="when">May – Oct 2024</div><div class="what">Industry–academia project</div><div class="where">Automess Telstar × Sookmyung SW-Centered University</div><div class="note">License-plate recognition and LiDAR point-cloud basics</div></li>
-          <li><div class="when">Mar 2024 –</div><div class="what">Research intern</div><div class="where">DCC Lab (Distributed Computing &amp; Cloud), Sookmyung Women's University</div></li>
-          <li><div class="when">Nov 2023 – May 2024</div><div class="what">Research intern, AI team</div><div class="where">Daewoong Pharmaceutical</div><div class="note">Diet recipe generation and meal recommendation</div></li>
+          <li><div class="when">Mar 2025 – present</div><div class="what">M.S. researcher</div><div class="where">LAMDA Lab, Sungkyunkwan University</div><div class="note">Mindrium national project: Mar – Dec 2025, May – Aug 2026</div></li>
+          <li><div class="when">Mar – Dec 2024</div><div class="what">Research intern</div><div class="where">DCC Lab (Distributed Computing &amp; Cloud), Sookmyung Women's University</div></li>
           <li><div class="when">Jun – Sep 2023</div><div class="what">Research intern</div><div class="where">Computer Science &amp; Engineering, Yonsei University</div></li>
           <li><div class="when">Jun – Aug 2022</div><div class="what">Student researcher</div><div class="where">Soft Foundry Institute, Seoul National University</div><div class="note">WE-MEET AI-Bio Fabrication project</div></li>
           <li><div class="when">Sep 2020 – Mar 2021</div><div class="what">Student researcher</div><div class="where">ISi Lab, Graduate School of Information, Yonsei University</div><div class="note">Smart City Challenge (Songdo, Incheon), Ministry of Land, Infrastructure and Transport</div></li>
         </ul>
       </div>
       <div>
-        <h3 style="margin-top:0">Talks, teaching &amp; community</h3>
+        <h3 style="margin-top:0">Industry</h3>
         <ul class="tl">
-          <li><div class="when">2025</div><div class="what">Speaker, MongoDB Korea Meetup</div><div class="note">Using MongoDB in the medical domain</div></li>
-          <li><div class="when">May 2026</div><div class="what">Practice coach, FastCampus</div><div class="note">Claude Code course for corporate teams</div></li>
-          <li><div class="when">Jul 2025 – Feb 2026</div><div class="what">Coach, Yonsei AX Coding Camp</div><div class="note">RAG services, AI agents with n8n and the OpenAI API, Python with ChatGPT</div></li>
-          <li><div class="when">May – Aug 2023</div><div class="what">Linear algebra mentor, SOLUX</div><div class="note">Sookmyung's central programming club</div></li>
-          <li><div class="when">May 2023</div><div class="what">Practice coach, FastCampus B2B course</div></li>
-          <li><div class="when">Sep – Dec 2022</div><div class="what">Python practice tutor</div><div class="note">Logical Thinking and Software, Sookmyung Women's University</div></li>
-          <li><div class="when">Nov 2021 – Mar 2022</div><div class="what">Processing coding mentor</div><div class="note">Midam Scholarship Foundation, Ulsan</div></li>
+          <li><div class="when">Nov 2024 – present</div><div class="what">Researcher</div><div class="where">CiKLux · healthcare &amp; clinical AI</div></li>
+          <li><div class="when">May – Oct 2024</div><div class="what">Industry–academia project</div><div class="where">Automess Telstar × Sookmyung SW-Centered University</div><div class="note">License-plate recognition and LiDAR point-cloud basics</div></li>
+          <li><div class="when">Nov 2023 – May 2024</div><div class="what">Research intern, AI team</div><div class="where">Daewoong Pharmaceutical</div><div class="note">Diet recipe generation and meal recommendation</div></li>
+        </ul>
+        <h3>Talks &amp; community</h3>
+        <ul class="tl">
+          <li><div class="when">Nov 2025</div><div class="what">Speaker, MongoDB Korea Meetup</div><div class="note">Using MongoDB in the medical domain</div></li>
           <li><div class="when">Community</div><div class="what">OUTTA</div><div class="note">Member of a non-profit AI education community</div></li>
+          <li><div class="when">Volunteer</div><div class="what">Compassion Mate, 19th cohort</div><div class="note">Compassion Korea</div></li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<section id="honors">
+<section id="teaching">
+  <div class="wrap">
+    <h2>Teaching &amp; mentoring</h2>
+    <p class="lead">From elementary school math to AI coding camps for working adults.</p>
+    <div class="two">
+      <div>
+        <h3 style="margin-top:0">AI &amp; programming</h3>
+        <ul class="tl">
+          <li><div class="when">May 2026</div><div class="what">Practice coach — Claude Code for corporate teams</div><div class="note">FastCampus · hands-on coaching, Q&amp;A and debugging</div></li>
+          <li><div class="when">Jan – Feb 2026</div><div class="what">Coach — AI agents with n8n and the OpenAI API</div><div class="note">Yonsei AX Coding Camp (with Modulabs) · team coaching</div></li>
+          <li><div class="when">Jan – Feb 2026</div><div class="what">Coach — Understanding Python with ChatGPT</div><div class="note">Yonsei AX Coding Camp (with Modulabs)</div></li>
+          <li><div class="when">Jul – Aug 2025</div><div class="what">Coach — building RAG services</div><div class="note">Yonsei AX Coding Camp</div></li>
+          <li><div class="when">2025</div><div class="what">OUTTA AI Bootcamp, data track</div><div class="note">Data preprocessing session and a persona-chatbot project with DPO</div></li>
+          <li><div class="when">May – Aug 2023</div><div class="what">Linear algebra mentor</div><div class="note">SOLUX, Sookmyung's central programming club</div></li>
+          <li><div class="when">May 2023</div><div class="what">Practice coach — B2B course</div><div class="note">FastCampus</div></li>
+          <li><div class="when">Sep – Dec 2022</div><div class="what">Python practice tutor</div><div class="note">Logical Thinking and Software (required course), Sookmyung Women's University</div></li>
+          <li><div class="when">Nov 2021 – Mar 2022</div><div class="what">Processing coding mentor (elementary)</div><div class="note">Midam Scholarship Foundation, Ulsan · also a scholarship recipient</div></li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="margin-top:0">Mathematics</h3>
+        <ul class="tl">
+          <li><div class="when">Aug 2023 – present</div><div class="what">Math instructor</div><div class="note">Private academy · grade 6 through grade 12</div></li>
+          <li><div class="when">Mar 2024 – Feb 2025</div><div class="what">Middle-school math mentor</div><div class="note">KB 라스쿨 mentoring program (volunteer)</div></li>
+          <li><div class="when">Fall 2021</div><div class="what">Math mentor for a 9th grader</div><div class="note">Yongsan-gu Office mentoring program</div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="honors" class="alt">
   <div class="wrap">
     <h2>Honors &amp; awards</h2>
     <div class="two">
       <ul class="hon">
         <li><span class="y">2026</span><span>Minister of Oceans and Fisheries Award<br><span class="o">2026 Ocean Science AI × Big Data Competition</span></span></li>
         <li><span class="y">2026</span><span>Seoul RISE Scholarship<br><span class="o">Sungkyunkwan University (also 2025)</span></span></li>
-        <li><span class="y">2025</span><span>Graduate Convergence Research ESG Poster Competition<br><span class="o">Sungkyunkwan University</span></span></li>
+        <li><span class="y">2025</span><span>Excellence Award, Graduate Convergence Research · ESG Poster Competition<br><span class="o">Sungkyunkwan University</span></span></li>
         <li><span class="y">2024</span><span>Council Chair's Award<br><span class="o">National Research Foundation of Korea &amp; Innovation-Sharing Universities</span></span></li>
         <li><span class="y">2023</span><span>Encouragement Award — NLP-based voice-phishing prevention<br><span class="o">Korea IT Women Enterprise Association</span></span></li>
         <li><span class="y">2023</span><span>Excellence Award, Digital Power On (1st cohort)<br><span class="o">Hana Financial Group</span></span></li>
+        <li><span class="y">2023</span><span>Finalist, Samjong KPMG ESG competition</span></li>
       </ul>
       <ul class="hon">
-        <li><span class="y">2023</span><span>Finalist, Samjong KPMG ESG competition<br><span class="o">Team Octopus</span></span></li>
         <li><span class="y">2022</span><span>1st Place, AI Challenge for Biodiversity — data-analysis league<br><span class="o">SK hynix</span></span></li>
         <li><span class="y">2022</span><span>Excellence Award (Shinhan Card track), 1st Shinhan Big Data Hackathon<br><span class="o">Shinhan Financial Group</span></span></li>
         <li><span class="y">2022</span><span>Grand Prize, 2nd IPS<br><span class="o">Sookmyung IT Engineering × NAVER</span></span></li>
         <li><span class="y">2022</span><span>Sookmyung Future Talent Scholarship<br><span class="o">Sookmyung Women's University</span></span></li>
-        <li><span class="y">—</span><span>Excellence Award, Sookmyung × Kyushu University Hackathon<br><span class="o">Team Hackyusook</span></span></li>
+        <li><span class="y">2021</span><span>Midam Scholarship<br><span class="o">Midam Scholarship Foundation</span></span></li>
+        <li><span class="y">2020</span><span>Excellence Award, Sookmyung × Kyushu University Hackathon</span></li>
       </ul>
     </div>
 
     <h3>Skills</h3>
     <div class="skills">
       <div><b>Languages</b><span>Python, SQL (MySQL), R, SPSS; Java and JavaScript for app work</span></div>
-      <div><b>ML / DL</b><span>PyTorch, Hugging Face, scikit-learn, TensorFlow, LangChain</span></div>
-      <div><b>Apps &amp; data</b><span>Streamlit, Django, Flask, MongoDB, Elasticsearch, Tableau</span></div>
-      <div><b>Certificates &amp; language</b><span>Social Survey Analyst Lv.2, ADsP, SQLD · TOEIC 955, OPIc IH</span></div>
+      <div><b>ML / DL</b><span>PyTorch, Hugging Face, scikit-learn, TensorFlow, LangChain, TRL</span></div>
+      <div><b>Apps &amp; data</b><span>Streamlit, Django, Flask, MongoDB, Elasticsearch, Tableau, AWS</span></div>
+      <div><b>Certificates &amp; language</b><span>Social Survey Analyst Lv.2, ADsP, SQLD · TOEIC 955, OPIc IH, New TEPS 434</span></div>
     </div>
   </div>
 </section>
 
-<section id="contact" class="alt contact">
+<section id="contact" class="contact">
   <div class="wrap">
     <h2>Get in touch</h2>
     <p class="lead" style="margin:0 auto">I'm happy to talk about medical and multimodal AI, anomaly detection, or collaboration.</p>
@@ -535,12 +497,6 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
 <footer>© 2026 Roseanne Jiwon Park · Seoul, Korea</footer>
 
 <script>
-document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
-  document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('on'));
-  b.classList.add('on');
-  const f=b.dataset.f;
-  document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hide',f!=='all'&&!c.dataset.c.split(' ').includes(f)));
-}));
 document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));
 const secs=[...document.querySelectorAll('section[id]')];
 addEventListener('scroll',()=>{
