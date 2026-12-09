@@ -122,6 +122,13 @@ h3{font-family:var(--serif);font-size:20px;color:var(--navy);margin:32px 0 14px}
 .skills b{display:block;color:var(--navy);margin-bottom:6px;font-size:14px}
 .skills span{font-size:14px;color:var(--muted)}
 
+.train{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.train div.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.train h4{font-family:var(--serif);font-size:18px;color:var(--navy);margin:0 0 10px}
+.train ul{list-style:none;margin:0;padding:0;font-size:14.5px}
+.train li{padding:7px 0;border-bottom:1px dashed var(--line)}
+.train li:last-child{border-bottom:0}
+.train li span{display:block;color:var(--muted);font-size:13px}
 .contact{text-align:center}
 .contact .btns{justify-content:center;margin-top:18px}
 .contact .btn{color:var(--navy);border-color:var(--line);background:#fff}
@@ -136,7 +143,7 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
   .hero .wrap{grid-template-columns:1fr;gap:20px;padding-top:44px;padding-bottom:44px}
   .photo{width:112px;height:112px}
   .hero h1{font-size:34px}
-  .about,.two,.group{grid-template-columns:1fr}
+  .about,.two,.group,.train{grid-template-columns:1fr}
   .pub{grid-template-columns:1fr;gap:6px}
   .news li{grid-template-columns:80px 1fr}
 }
@@ -154,6 +161,7 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
       <a href="#teaching">Teaching</a>
+      <a href="#training">Training</a>
       <a href="#honors">Honors</a>
       <a href="#contact">Contact</a>
     </div>
@@ -396,7 +404,7 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
         <ul class="tl">
           <li><div class="when">Mar 2025 – present</div><div class="what">M.S. researcher</div><div class="where">LAMDA Lab, Sungkyunkwan University</div><div class="note">Mindrium national project: Mar – Dec 2025, May – Aug 2026</div></li>
           <li><div class="when">Mar – Dec 2024</div><div class="what">Research intern</div><div class="where">DCC Lab (Distributed Computing &amp; Cloud), Sookmyung Women's University</div></li>
-          <li><div class="when">Jun – Sep 2023</div><div class="what">Research intern</div><div class="where">Computer Science &amp; Engineering, Yonsei University</div></li>
+          <li><div class="when">Jun – Sep 2023</div><div class="what">Research intern</div><div class="where">MIDAS Lab, Computer Science &amp; Engineering, Yonsei University</div></li>
           <li><div class="when">Jun – Aug 2023</div><div class="what">Student researcher</div><div class="where">Soft Foundry Institute, Seoul National University</div><div class="note">WE-MEET AI-Bio Fabrication project</div></li>
           <li><div class="when">Sep 2020 – Mar 2021</div><div class="what">Student researcher</div><div class="where">ISi Lab, Graduate School of Information, Yonsei University</div><div class="note">Smart City Challenge (Songdo, Incheon), Ministry of Land, Infrastructure and Transport</div></li>
         </ul>
@@ -432,6 +440,7 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
           <li><div class="when">Jan – Feb 2026</div><div class="what">Coach — Understanding Python with ChatGPT</div><div class="note">Yonsei AX Coding Camp (with Modulabs)</div></li>
           <li><div class="when">Jul – Aug 2025</div><div class="what">Coach — building RAG services</div><div class="note">Yonsei AX Coding Camp</div></li>
           <li><div class="when">2025</div><div class="what">OUTTA AI Bootcamp — content team</div><div class="note">Planned and prepared the data-track project (persona chatbot with DPO) and its preprocessing materials</div></li>
+          <li><div class="when">Sep – Dec 2024</div><div class="what">University mentor — Youth SW Companion Project</div><div class="note">Software mentoring for teenagers (청소년 SW 동행프로젝트)</div></li>
           <li><div class="when">May – Aug 2023</div><div class="what">Linear algebra mentor</div><div class="note">SOLUX, Sookmyung's central programming club</div></li>
           <li><div class="when">May 2023</div><div class="what">Practice coach — B2B course</div><div class="note">FastCampus</div></li>
           <li><div class="when">Sep – Dec 2022</div><div class="what">Python practice tutor</div><div class="note">Logical Thinking and Software (required course), Sookmyung Women's University</div></li>
@@ -446,6 +455,40 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
           <li><div class="when">Fall 2021</div><div class="what">Math mentor for a 9th grader</div><div class="note">Yongsan-gu Office mentoring program</div></li>
         </ul>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="training">
+  <div class="wrap">
+    <h2>Education &amp; training</h2>
+    <p class="lead">Courses, bootcamps and certificates outside my degree programs.</p>
+    <div class="train">
+      <div class="box"><h4>AI &amp; data programs</h4><ul>
+        <li>LG Aimers<span>LG AI Research's AI training program</span></li>
+        <li>Coaching Study: Data Science Projects 2024<span>boostcourse</span></li>
+        <li>Python &amp; Data, AI<span>Hana Financial Group</span></li>
+        <li>“누구나 AI” deep-learning bootcamp<span>Alpaco · crawling, text mining, NLP &amp; speech, image recognition, object detection, pose-estimation project</span></li>
+        <li>SQL course<span>Government-funded training</span></li>
+      </ul></div>
+      <div class="box"><h4>Cloud &amp; visualization</h4><ul>
+        <li>AWS pre-certification training (completed)<span>with AWS 101 and the AWS × AINation pre-course</span></li>
+        <li>Google Cloud</li>
+        <li>Tableau<span>TWBX, 7th cohort</span></li>
+        <li>Power BI</li>
+      </ul></div>
+      <div class="box"><h4>Micro-degrees &amp; workshops</h4><ul>
+        <li>Big Data Analytics micro-degree<span>Sookmyung Women's University</span></li>
+        <li>Big Data Self-Designed (Intermediate) micro-degree<span>Sookmyung Women's University</span></li>
+        <li>2024 Winter BIO + AI Convergence Workshop</li>
+        <li>CO-SHOW 2024 · CO-DATA Station<span>Council Chair's Award</span></li>
+      </ul></div>
+      <div class="box"><h4>Certificates &amp; languages</h4><ul>
+        <li>Social Survey Analyst, Level 2<span>Apr 2023</span></li>
+        <li>SQLD<span>Sep 2022</span></li>
+        <li>ADsP (Advanced Data Analytics Semi-Professional)<span>Mar 2022</span></li>
+        <li>TOEIC 955 · New TEPS 434 · OPIc IH<span>2024</span></li>
+      </ul></div>
     </div>
   </div>
 </section>
@@ -478,7 +521,6 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
       <div><b>Languages</b><span>Python, SQL (MySQL), R, SPSS; Java and JavaScript for app work</span></div>
       <div><b>ML / DL</b><span>PyTorch, Hugging Face, scikit-learn, TensorFlow, LangChain, TRL</span></div>
       <div><b>Apps &amp; data</b><span>Streamlit, Django, Flask, MongoDB, Elasticsearch, Tableau, AWS</span></div>
-      <div><b>Certificates &amp; language</b><span>Social Survey Analyst Lv.2, ADsP, SQLD · TOEIC 955, OPIc IH, New TEPS 434</span></div>
     </div>
   </div>
 </section>
