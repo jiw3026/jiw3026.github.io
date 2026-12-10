@@ -53,10 +53,16 @@ h3{font-family:var(--serif);font-size:20px;color:var(--navy);margin:32px 0 14px}
 
 .about{display:grid;grid-template-columns:1.5fr 1fr;gap:40px}
 .about p{margin:0 0 14px}
-.focus{display:grid;gap:12px}
+.focus{display:grid;gap:12px;align-content:start}
 .focus div{background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:10px;padding:12px 16px}
 .focus b{display:block;color:var(--navy);font-size:15px}
 .focus span{color:var(--muted);font-size:14px}
+.aims{margin:0 0 4px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.aims div{background:var(--sky);border-radius:12px;padding:16px 18px}
+.aims b{display:block;font-family:var(--serif);font-size:17px;color:var(--navy);margin-bottom:4px}
+.aims span{font-size:14.5px;color:var(--ink)}
+.creed{font-family:var(--serif);font-style:italic;font-size:18px;color:var(--navy);border-left:4px solid var(--accent);padding:2px 0 2px 14px;margin:6px 0 0}
+@media(max-width:760px){.aims{grid-template-columns:1fr}}
 .edu{margin-top:18px;font-size:14.5px}
 .edu div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px dashed var(--line)}
 .edu small{color:var(--muted);white-space:nowrap}
@@ -194,6 +200,7 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
         <p>I am an M.S. researcher in the Department of Applied Artificial Intelligence at <b>Sungkyunkwan University</b>, advised by <b>Prof. Hayoung Oh</b> in the LAMDA Lab (Learning and Mining from Multimodal DAtaset).</p>
         <p>I came to AI from <b>statistics</b>. As an undergraduate I combined statistics, IT engineering and big-data analytics, worked on applied projects in finance, public data and NLP, and joined the AI team at <b>Daewoong Pharmaceutical</b> for recipe generation and diet recommendation. I am now also a researcher at <b>CiKLux</b>, a healthcare and clinical company.</p>
         <p>My work is application-driven. If the data is medical or multimodal (chest X-rays, clinical records, sensor streams, images with text), I want to work with it. I also build datasets and models for industrial inspection, and I care about whether a model should answer at all: selective prediction, calibration and evidence checking.</p>
+        <p class="creed">I believe technology should be used for people.</p>
         <div class="edu">
           <div><span><b>M.S., Applied Artificial Intelligence</b> — Sungkyunkwan University</span><small>2025 – present</small></div>
           <div><span><b>B.S., Sookmyung Women's University</b><span class="sub">Statistics (intensive major) · IT Engineering (double major) · Big Data Analytics (interdisciplinary major)</span></span><small>2020 – 2025</small></div>
@@ -208,8 +215,15 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
       </div>
     </div>
 
+    <h3>What I'm working toward</h3>
+    <div class="aims">
+      <div><b>AI that knows when to step back</b><span>In a hospital, a model that answers everything is not helpful. I want to build clinical AI that can tell when it should defer to a clinician, explain what its answer rests on, and be checked by the people who rely on it.</span></div>
+      <div><b>From benchmarks to bedside</b><span>Patients produce signals, images and records that change over time. I want to turn this data into decision support that fits how care is actually delivered, and to share it as open code and tools that others can use and audit.</span></div>
+    </div>
+
     <h3>News</h3>
     <ul class="news">
+      <li><time>Dec 2026</time><span><b>JAKE</b> accepted as a poster at <b>ACM SAC 2027</b> (Applications and Systems for Healthcare track).</span></li>
       <li><time>Dec 2026</time><span><b>TAESAN</b> will be presented at <b>ACCV 2026</b> in Osaka.</span></li>
       <li><time>Nov 2026</time><span>Received the <b>Minister of Oceans and Fisheries Award</b> at the 2026 Ocean Science AI × Big Data Competition, and presented the ocean-observation AI poster at the Korean Society of Oceanography.</span></li>
       <li><time>Oct 2026</time><span>Co-authored <b>SPHERE</b> presented at <b>IEEE ISMAR 2026</b>.</span></li>
@@ -224,6 +238,16 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
   <div class="wrap">
     <h2>Publications</h2>
     <p class="lead">International conferences and workshops. <b>Bold</b> marks me.</p>
+
+    <div class="pub">
+      <div class="venue">ACM SAC 2027<br><span class="pill">Poster</span></div>
+      <div>
+        <div class="t">JAKE: Joint Transition–Failure Risk for Post-hoc Deferral in Sequential Clinical Recommendation</div>
+        <div class="a"><b>Jiwon Park</b>, Youngjin Lee, Hayoung Oh</div>
+        <div class="d">An ICU treatment recommender should hand a decision back to clinicians when the patient is about to deteriorate and the recommendation departs from what clinicians would do. JAKE estimates this joint risk after training and defers those cases first, cutting such exposure by about 26% over random deferral at 85% coverage on MIMIC-IV under strict temporal features.</div>
+        <div class="lk"><a href="https://github.com/jiw3026/JAKE">Code</a></div>
+      </div>
+    </div>
 
     <div class="pub">
       <div class="venue">ACCV 2026<br><span class="pill">Conference</span></div>
@@ -317,12 +341,13 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
       <article class="group">
         <div>
           <h4>Medical &amp; health services</h4>
-          <p class="sum">Taking a model past the notebook: eye-disease classification on OCT images served to clinicians, skin-lesion classification with a diagnosis history, pose-based exercise feedback, a mindfulness chatbot, and platform work for a lab mental-health project.</p>
+          <p class="sum">Taking a model past the notebook: EEG-based alcoholism detection, eye-disease classification on OCT images served to clinicians, skin-lesion classification with a diagnosis history, pose-based exercise feedback, a mindfulness chatbot, and platform work for a lab mental-health project.</p>
           <p class="take"><b>What I took away</b>Health data changes shape often and carries patient information, so storage design and what is shown on screen matter as much as accuracy.</p>
           <div class="stack"><span>PyTorch</span><span>Keras</span><span>Django</span><span>Next.js</span><span>Flask</span><span>MongoDB</span><span>MySQL</span><span>AWS EC2</span></div>
         </div>
         <ul class="plist">
           <li><b>Mindrium</b> — platform for a mental-health self-care service (lab national project) <span class="y">· 2025.03–12, 2026.05–08</span></li>
+          <li><b>EEG-based alcoholism detection</b> — SVM / random-forest baselines on the public <a href="https://doi.org/10.24432/C5TS3D">UCI EEG Database</a>, then PCA or ICA artifact removal, 5-level Daubechies-4 DWT and a 1D-CNN; ICA + DWT input reached 95.6% vs 81.2% for the raw-signal CNN (19 channels), with ablations on each step <span class="y">· 2023–24 · team of 3, presenter · deep daiv. Open Seminar</span></li>
           <li><b>AEYE</b> — OCT eye-disease diagnosis web <span class="y">· 2024</span> · <a href="https://github.com/2024-Hanium-A-EYE">org</a></li>
           <li><b>Future Skin Care</b> — HAM10000 skin-lesion CNN + Django server <span class="y">· 2023</span> · <a href="https://github.com/jiw3026/FAI_project_server">code</a></li>
           <li><b>AI home PT</b> — HRNet pose estimation + LSTM/GRU form check <span class="y">· 2023</span></li>
@@ -419,6 +444,7 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
         <h3>Talks &amp; community</h3>
         <ul class="tl">
           <li><div class="when">Nov 2025</div><div class="what">Speaker, MongoDB Korea Meetup</div><div class="note">Using MongoDB in the medical domain</div></li>
+          <li><div class="when">Fall 2022 – Spring 2024</div><div class="what">FIND-A (파인드알파)</div><div class="note">Financial big-data society · quant, economics and finance projects</div></li>
           <li><div class="when">Community</div><div class="what">OUTTA</div><div class="note">Member of a non-profit AI education community</div></li>
           <li><div class="when">Volunteer</div><div class="what">Compassion Mate, 19th cohort</div><div class="note">Compassion Korea</div></li>
         </ul>
